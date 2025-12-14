@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Egg Breaker</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="game-container">
+        <div class="header-section">
+            <h1 class="main-title">EGG CLICKER</h1>
+            <p class="cta-text">TAP TO CRACK!</p>
+        </div>
+
+        <div class="score-container">
+            <h1 id="health-display">1000000</h1>
+        </div>
+
+        <div class="egg-container">
+            <div id="cheat-btn" title="???"></div>
+            <div id="egg" class="egg">
+                <img id="egg-img" src="brown_egg.png" alt="Egg" draggable="false">
+            </div>
+        </div>
+
+        <div class="tools-grid">
+            <button class="tool-btn" data-damage="1" data-tool="hand">
+                <span class="icon">👋</span>
+                <span class="label">BARE HAND</span>
+            </button>
+            <button class="tool-btn" data-damage="10" data-tool="rubber-hammer">
+                <span class="icon">🔨</span>
+                <span class="label">RUBBER HAMMER</span>
+            </button>
+            <button class="tool-btn" data-damage="25" data-tool="metal-hammer">
+                <span class="icon">⚒️</span>
+                <span class="label">METAL HAMMER</span>
+            </button>
+            <button class="tool-btn" data-damage="50" data-tool="racket">
+                <span class="icon">🎾</span>
+                <span class="label">TENNIS RACKET</span>
+            </button>
+            <button class="tool-btn" data-damage="100" data-tool="bat">
+                <span class="icon">🏏</span>
+                <span class="label">BASEBALL BAT</span>
+            </button>
+            <button class="tool-btn" data-damage="250" data-tool="club">
+                <span class="icon">⛳</span>
+                <span class="label">GOLF CLUB</span>
+            </button>
+            <button class="tool-btn" data-damage="500" data-tool="bottle">
+                <span class="icon">🍾</span>
+                <span class="label">CHAMPAGNE</span>
+            </button>
+            <button class="tool-btn" data-damage="1000" data-tool="bomb">
+                <span class="icon">💣</span>
+                <span class="label">BOMB XD</span>
+            </button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
